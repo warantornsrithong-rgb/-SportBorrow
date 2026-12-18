@@ -1,1 +1,5 @@
-
+{
+  "appId": "com.sportborrow.app",
+  "appName": "SportBorrow | ยืม–คืนอุปกรณ์กีฬา",
+  "webDir": "www"
+}
